@@ -75,6 +75,8 @@ To conclude this document here's what the technical overview looks like for our 
 - If possible ([research here](https://github.com/FilledStacks/boxtout/issues/1)) then i'd like each group to manage or at least house its own Firestore security rules.
 - We'll use a backwards compatible implementation of API version management over adding the version into the name of the url (Need some input from more advanced backend developers).
 
+Please use [this thread](https://github.com/FilledStacks/boxtout/issues/2) to contribute to the discussion.
+
 ## Up next
 
 Just as a quick note on what's next to prime the think boxes:
