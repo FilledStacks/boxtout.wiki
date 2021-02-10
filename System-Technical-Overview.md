@@ -26,7 +26,7 @@ We'll have different types of cloud functions which we can categorise and locate
 
 - **Reactive functions**: These functions are listening for changes and will only run whenever any of those changes occur. The common ones are listening to a new entry in a collection or listening to an update in a document. This will be used throughout the backend to keep things separate and easy to extend.
 
-- **Idle functions**: These are functions that will stay idle unless called explicitly from an http request or through the cloud functions SDK that is available. This is seen in the checkout request and most likely through the function that we'll use to add a payment method into our system for a user. These functions will make use of express as noted in the [final comment from Rodrigo](https://github.com/FilledStacks/boxtout/discussions/5#discussioncomment-310388). Each of the resources will expose a single cloud function endpoint using express and we will internally split the paths and perform the intended actions. 
+- **RESTful functions**: These are functions that will run only when called explicitly from an http request or through the cloud functions SDK that is available. This is seen in the checkout request and most likely through the function that we'll use to add a payment method into our system for a user. These functions will make use of express as noted in the [final comment from Rodrigo](https://github.com/FilledStacks/boxtout/discussions/5#discussioncomment-310388). Each of the resources will expose a single cloud function endpoint using express and we will internally split the paths and perform the intended actions. 
 
 ## Data models
 
